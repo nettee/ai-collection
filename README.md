@@ -4,6 +4,10 @@
 
 ## 📋 快速导航
 
+### Skills
+
+- [Debug Mode](content/skills/debug-mode) - 通过假设-分析流程进行调试的 skill
+
 ### Prompts
 
 - [把「Python 之禅」放到 Claude Code 中](content/zen-of-python-prompt/README.md) - 定义了 Claude Code 开发规范的 Prompt
