@@ -6,7 +6,9 @@
 
 ### Skills
 
-- [Debug Mode](content/skills/debug-mode) - 通过假设-分析流程进行调试的 skill
+| 名称 | 描述 | 安装方法 |
+| --- | --- | --- |
+| [Debug Mode](content/skills/debug-mode) | 通过假设-分析流程进行调试的 skill | `npx skills add https://github.com/nettee/ai-collection/tree/main/content/skills/debug-mode` |
 
 ### Prompts
 
